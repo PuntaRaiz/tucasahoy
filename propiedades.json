@@ -1,0 +1,156 @@
+{
+  "propiedades": [
+    {
+      "id": 1,
+      "titulo": "Terreno amplio ",
+      "precio": "$620,000.00",
+      "tipo": "Terreno",
+      "estatus": "venta",
+      "ubicacion": "Peñuela, Amatlan de los Reyes, Veracruz",
+      "metros_cuadrados": 120,
+      "destacada": true,
+      "imagen_principal": "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?w=500&h=400&fit=crop",
+      "imagenes": [
+        "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?w=500&h=400&fit=crop",
+        "https://images.unsplash.com/photo-1554995207-c18210cc0368?w=500&h=400&fit=crop",
+        "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?w=500&h=400&fit=crop"
+      ]
+    },
+    {
+      "id": 2,
+      "titulo": "Casa Unifamiliar cofmyjhgjgn",
+      "descripcion": "Casa amplia con jardín trasero, ideal para familias. Ubicada en una zona tranquila y segura. Próxima a escuelas y parques. Casa bien mantenida con excelentes acabados.",
+      "precio": 320000,
+      "tipo": "Casa",
+      "estatus": "venta",
+      "ubicacion": "Zona Residencial",
+      "habitaciones": 4,
+      "banios": 3,
+      "parking": 2,
+      "metros_cuadrados": 180,
+      "destacada": true,
+      "imagen_principal": "https://images.unsplash.com/photo-1568605114967-8130f3a36994?w=500&h=400&fit=crop",
+      "imagenes": [
+        "https://images.unsplash.com/photo-1568605114967-8130f3a36994?w=500&h=400&fit=crop",
+        "https://images.unsplash.com/photo-1564013799919-ab600027ffc6?w=500&h=400&fit=crop",
+        "https://images.unsplash.com/photo-1576941089067-2de3dd663030?w=500&h=400&fit=crop"
+      ]
+    },
+    {
+      "id": 3,
+      "titulo": "Apartamento Ejecutivo Premium",
+      "descripcion": "Apartamento de lujo con vistas panorámicas, en edificio de clase alta. Acabados premium, seguridad 24/7, áreas comunes con gym y piscina. Totalmente amueblado.",
+      "precio": 450000,
+      "tipo": "Apartamento",
+      "estatus": "venta",
+      "ubicacion": "Zona Financiera",
+      "habitaciones": 3,
+      "banios": 3,
+      "parking": 2,
+      "metros_cuadrados": 150,
+      "destacada": true,
+      "imagen_principal": "https://images.unsplash.com/photo-1545324418-cc61a32e4480?w=500&h=400&fit=crop",
+      "imagenes": [
+        "https://images.unsplash.com/photo-1545324418-cc61a32e4480?w=500&h=400&fit=crop",
+        "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?w=500&h=400&fit=crop",
+        "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=500&h=400&fit=crop"
+      ]
+    },
+    {
+      "id": 4,
+      "titulo": "Apartamento para Renta - Zona Norte",
+      "descripcion": "Apartamento cómodo en zona norte, cercano a universidades y comercios. Perfecto para estudiantes o profesionales. Bien iluminado y ventilado. Disponible inmediatamente.",
+      "precio": 1200,
+      "tipo": "Apartamento",
+      "estatus": "renta",
+      "ubicacion": "Zona Norte",
+      "habitaciones": 2,
+      "banios": 1,
+      "parking": 0,
+      "metros_cuadrados": 80,
+      "destacada": false,
+      "imagen_principal": "https://images.unsplash.com/photo-1487672144351-f8d4c29dc869?w=500&h=400&fit=crop",
+      "imagenes": [
+        "https://images.unsplash.com/photo-1487672144351-f8d4c29dc869?w=500&h=400&fit=crop",
+        "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?w=500&h=400&fit=crop"
+      ]
+    },
+    {
+      "id": 5,
+      "titulo": "Oficina Comercial Moderna",
+      "descripcion": "Oficina bien ubicada con acabados modernos. Ideal para consultorías, agencias o startups. Excelente para recibir clientes. Espacio diáfano y flexible.",
+      "precio": 2500,
+      "tipo": "Oficina",
+      "estatus": "renta",
+      "ubicacion": "Área Comercial",
+      "habitaciones": 0,
+      "banios": 1,
+      "parking": 1,
+      "metros_cuadrados": 100,
+      "destacada": false,
+      "imagen_principal": "https://images.unsplash.com/photo-1504384308090-c894fdcc538d?w=500&h=400&fit=crop",
+      "imagenes": [
+        "https://images.unsplash.com/photo-1504384308090-c894fdcc538d?w=500&h=400&fit=crop",
+        "https://images.unsplash.com/photo-1552664730-d307ca884978?w=500&h=400&fit=crop"
+      ]
+    },
+    {
+      "id": 6,
+      "titulo": "Casa Campestre con Vista al brinco de Agua",
+      "descripcion": "Casa de descanso rodeada de naturaleza. Perfecta como segunda residencia o retiro. Agua y servicios incluidos. Entrada privada y segura.",
+      "precio": 180000,
+      "tipo": "Casa",
+      "estatus": "venta",
+      "ubicacion": "Zona Rural",
+      "habitaciones": 3,
+      "banios": 2,
+      "parking": 1,
+      "metros_cuadrados": 140,
+      "destacada": false,
+      "imagen_principal": "https://images.unsplash.com/photo-1564013799919-ab600027ffc6?w=500&h=400&fit=crop",
+      "imagenes": [
+        "https://images.unsplash.com/photo-1564013799919-ab600027ffc6?w=500&h=400&fit=crop",
+        "https://images.unsplash.com/photo-1568605114967-8130f3a36994?w=500&h=400&fit=crop"
+      ]
+    },
+    {
+      "id": 7,
+      "titulo": "Loft Industrial Convertido",
+      "descripcion": "Loft moderno en edificio restaurado. Techos altos, grandes ventanales y abundante luz natural. Zona trendy con restaurantes y cafés cercanos.",
+      "precio": 280000,
+      "tipo": "Loft",
+      "estatus": "venta",
+      "ubicacion": "Barrio Antiguo",
+      "habitaciones": 2,
+      "banios": 2,
+      "parking": 1,
+      "metros_cuadrados": 110,
+      "destacada": false,
+      "imagen_principal": "https://images.unsplash.com/photo-1493857671505-72967e2e2760?w=500&h=400&fit=crop",
+      "imagenes": [
+        "https://images.unsplash.com/photo-1493857671505-72967e2e2760?w=500&h=400&fit=crop",
+        "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?w=500&h=400&fit=crop"
+      ]
+    },
+    {
+      "id": 8,
+      "titulo": "Penthouse de Lujo",
+      "descripcion": "Penthouse exclusivo con terraza panorámica. Vistas de 360 grados, piscina privada, spa y sauna. Acabados de altísima calidad. Privacidad total.",
+      "precio": 850000,
+      "tipo": "Apartamento",
+      "estatus": "venta",
+      "ubicacion": "Distrito Premium",
+      "habitaciones": 4,
+      "banios": 4,
+      "parking": 3,
+      "metros_cuadrados": 320,
+      "destacada": true,
+      "imagen_principal": "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=500&h=400&fit=crop",
+      "imagenes": [
+        "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=500&h=400&fit=crop",
+        "https://images.unsplash.com/photo-1545324418-cc61a32e4480?w=500&h=400&fit=crop",
+        "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?w=500&h=400&fit=crop"
+      ]
+    }
+  ]
+}

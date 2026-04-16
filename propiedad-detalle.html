@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Detalle de Propiedad - Inmobiliaria Premium</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header>
+    <nav>
+      <a href="index.html" class="logo">🏠 Inmobiliaria Premium</a>
+      <ul class="nav-menu">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="propiedades.html">Propiedades</a></li>
+        <li><a href="nosotros.html">Nosotros</a></li>
+        <li><a href="servicios.html">Servicios</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+      </ul>
+      <div class="nav-toggle">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="property-detail" id="propiedad-detalle">
+      <!-- Se llena dinámicamente con JavaScript -->
+      <div style="text-align: center; padding: 3rem;">
+        <p>Cargando propiedad...</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-content">
+      <div class="footer-section">
+        <h4>Inmobiliaria Premium</h4>
+        <p>Tu confianza es nuestra prioridad. Encontramos el hogar perfecto para ti.</p>
+      </div>
+      <div class="footer-section">
+        <h4>Menú</h4>
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="propiedades.html">Propiedades</a></li>
+          <li><a href="nosotros.html">Nosotros</a></li>
+          <li><a href="servicios.html">Servicios</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+      </div>
+      <div class="footer-section">
+        <h4>Contacto</h4>
+        <ul>
+          <li>📞 +1 (555) 123-4567</li>
+          <li>📧 info@inmobiliaria.com</li>
+          <li>📍 Calle Principal 123</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2024 Inmobiliaria Premium. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <a href="https://wa.me/1234567890?text=Hola,%20me%20interesa%20una%20propiedad" class="whatsapp-btn" title="Contáctanos por WhatsApp">💬</a>
+
+  <script src="js/main.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', function() {
+      const params = new URLSearchParams(window.location.search);
+      const id = parseInt(params.get('id'));
+
+      fetch('data/propiedades.json')
+        .then(response => response.json())
+        .then(data => {
+          const propiedad = data.propiedades.find(p => p.id === id);
+          if (propiedad) {
+            mostrarDetallePropiedad(propiedad);
+          } else {
+            document.getElementById('propiedad-detalle').innerHTML = '<div style="text-align: center; padding: 3rem;"><h2>Propiedad no encontrada</h2><a href="propiedades.html" class="btn btn-primary">Volver al catálogo</a></div>';
+          }
+        })
+        .catch(error => {
+          console.error('Error:', error);
+          document.getElementById('propiedad-detalle').innerHTML = '<div style="text-align: center; padding: 3rem;"><h2>Error al cargar la propiedad</h2><a href="propiedades.html" class="btn btn-primary">Volver al catálogo</a></div>';
+        });
+    });
+
+    function mostrarDetallePropiedad(prop) {
+      const container = document.getElementById('propiedad-detalle');
+
+      const galeriaHTML = `
+        <div class="detail-gallery">
+          <div class="detail-main-image" id="main-image" style="background-image: url('${prop.imagen_principal}');"></div>
+          <div class="detail-thumbnails">
+            ${prop.imagenes.map((img, index) => `
+              <div class="thumbnail ${index === 0 ? 'active' : ''}" style="background-image: url('${img}');" onclick="cambiarImagen('${img}', this);"></div>
+            `).join('')}
+          </div>
+        </div>
+      `;
+
+      const detallesHTML = `
+        <div class="detail-info">
+          <div class="detail-left">
+            <h1 class="detail-title">${prop.titulo}</h1>
+            <div class="detail-location">📍 ${prop.ubicacion}</div>
+            <div class="detail-price">${prop.estatus === 'venta' ? '$' : ''}${prop.precio.toLocaleString()}${prop.estatus === 'renta' ? '/mes' : ''}</div>
+
+            <h3 style="margin-top: 1.5rem; color: #2c3e50;">Características</h3>
+            <div class="detail-features-grid">
+              <div class="detail-feature">
+                <strong>${prop.habitaciones}</strong>
+                <span>Habitaciones</span>
+              </div>
+              <div class="detail-feature">
+                <strong>${prop.banios}</strong>
+                <span>Baños</span>
+              </div>
+              <div class="detail-feature">
+                <strong>${prop.parking}</strong>
+                <span>Estacionamiento</span>
+              </div>
+              <div class="detail-feature">
+                <strong>${prop.metros_cuadrados}</strong>
+                <span>m²</span>
+              </div>
+            </div>
+
+            <h3 style="margin-top: 1.5rem; color: #2c3e50;">Descripción</h3>
+            <p class="detail-description">${prop.descripcion}</p>
+
+            <h3 style="margin-top: 1.5rem; color: #2c3e50;">Información Adicional</h3>
+            <ul style="list-style: none; color: #2c3e50;">
+              <li style="margin-bottom: 0.5rem;">✓ Tipo: ${prop.tipo}</li>
+              <li style="margin-bottom: 0.5rem;">✓ Estado: ${prop.estatus === 'venta' ? 'Disponible para compra' : 'Disponible para renta'}</li>
+              <li style="margin-bottom: 0.5rem;">✓ Ubicación: ${prop.ubicacion}</li>
+            </ul>
+          </div>
+
+          <div class="detail-right">
+            <h3 style="margin-bottom: 1rem;">¿Interesado?</h3>
+            <div class="detail-actions">
+              <button class="btn btn-primary" onclick="window.location.href='https://wa.me/1234567890?text=Hola,%20me%20interesa%20la%20propiedad:%20${prop.titulo}%20-%20ID:%20${prop.id}'">
+                💬 Contactar por WhatsApp
+              </button>
+              <button class="btn btn-secondary" onclick="window.location.href='contacto.html'">
+                ✉️ Enviar Correo
+              </button>
+              <button class="btn btn-outline" onclick="window.location.href='propiedades.html'">
+                ← Volver al catálogo
+              </button>
+            </div>
+
+            <div style="background-color: #f5f7fa; padding: 1rem; border-radius: 5px; margin-top: 1rem;">
+              <h4 style="color: #2c3e50; margin-bottom: 0.5rem;">Información de la Agencia</h4>
+              <p style="font-size: 0.9rem; color: #7f8c8d; margin-bottom: 0.5rem;">Inmobiliaria Premium</p>
+              <p style="font-size: 0.9rem; color: #7f8c8d; margin-bottom: 0.5rem;">📞 +1 (555) 123-4567</p>
+              <p style="font-size: 0.9rem; color: #7f8c8d;">📧 info@inmobiliaria.com</p>
+            </div>
+          </div>
+        </div>
+      `;
+
+      container.innerHTML = galeriaHTML + detallesHTML;
+    }
+
+    function cambiarImagen(imagen, elemento) {
+      document.getElementById('main-image').style.backgroundImage = `url('${imagen}')`;
+      document.querySelectorAll('.thumbnail').forEach(thumb => thumb.classList.remove('active'));
+      elemento.classList.add('active');
+    }
+  </script>
+</body>
+</html>
